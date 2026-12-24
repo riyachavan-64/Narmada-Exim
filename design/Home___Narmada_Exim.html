@@ -1,0 +1,2669 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Narmada Exim | Food, Dairy, Sports Nutrition &amp; Functional Ingredients</title>
+  <meta name="description" content="Narmada Exim is a B2B food ingredient supplier offering amino acids, whey proteins, dairy ingredients, plant proteins, cocoa powders, hydrocolloids and functional ingredients.">
+  <meta property="og:title" content="Narmada Exim | Ingredients for Food, Nutrition &amp; Wellness">
+  <meta property="og:description" content="Explore our diverse portfolio of nutritional, dairy, plant-based and functional ingredients for food, beverage, sports nutrition and nutraceutical applications.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero-ingredients.webp">
+  <link rel="icon" type="image/png" href="assets/images/narmada-exim-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <style data-stitch-original-href="2e4264cca7381692===assets/css/style.css">/* ==========================================================================
+   Narmada Exim — Corporate Static Website Stylesheet
+   Palette & Brand Tokens
+   ========================================================================== */
+
+:root {
+  /* Brand Colours */
+  --color-aqua-teal: #118A99;
+  --color-deep-aqua: #0F3A42;
+  --color-logo-orange: #E27A3F;
+  --color-dark-orange: #B3561F;
+  --color-dark-orange-hover: #994718;
+  --color-mist: #F4FAFA;
+  --color-peach-tint: #FCE8DA;
+  --color-white: #FFFFFF;
+
+  /* Neutrals & Semantic Surfaces */
+  --color-text-primary: #0F3A42;
+  --color-text-secondary: #3D5A60;
+  --color-text-muted: #567379;
+  --color-border: #D8E6E8;
+  --color-border-strong: #B9D1D5;
+  --color-aqua-soft: #E6F4F6;
+  --color-footer-text: #E6F2F4;
+  --color-footer-muted: #B6D0D4;
+
+  /* Typography */
+  --font-heading: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1200px;
+  --header-height: 92px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Radius & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 9999px;
+  --shadow-sm: 0 1px 3px rgba(15, 58, 66, 0.06), 0 1px 2px rgba(15, 58, 66, 0.04);
+  --shadow-md: 0 6px 20px rgba(15, 58, 66, 0.08);
+  --shadow-lg: 0 12px 32px rgba(15, 58, 66, 0.10);
+
+  /* Transitions */
+  --transition-fast: 160ms ease;
+  --transition-base: 220ms ease;
+}
+
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-text-primary);
+  background-color: var(--color-mist);
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--color-aqua-teal);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-deep-aqua);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--color-deep-aqua);
+  line-height: 1.25;
+  margin-top: 0;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+p {
+  margin-top: 0;
+  color: var(--color-text-secondary);
+}
+
+/* Accessible Focus Indicators */
+:focus-visible {
+  outline: 3px solid var(--color-logo-orange);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: var(--space-4);
+  background: var(--color-deep-aqua);
+  color: var(--color-white);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  z-index: 1000;
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: var(--space-4);
+  color: var(--color-white);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Container & Sections */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-5);
+}
+
+.section {
+  padding-block: var(--space-16);
+}
+
+.section--white {
+  background-color: var(--color-white);
+}
+
+.section--mist {
+  background-color: var(--color-mist);
+}
+
+.section--peach {
+  background-color: var(--color-peach-tint);
+}
+
+.section--deep {
+  background-color: var(--color-deep-aqua);
+  color: var(--color-white);
+}
+
+.section--deep h2,
+.section--deep h3 {
+  color: var(--color-white);
+}
+
+.section--deep p {
+  color: var(--color-footer-text);
+}
+
+.section-header {
+  max-width: 700px;
+  margin-bottom: var(--space-10);
+}
+
+.section-header--center {
+  text-align: center;
+  margin-inline: auto;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-aqua-teal);
+  margin-bottom: var(--space-2);
+}
+
+.section--deep .eyebrow {
+  color: var(--color-logo-orange);
+}
+
+.section-title {
+  font-size: clamp(1.625rem, 2.5vw, 2.125rem);
+  margin-bottom: var(--space-3);
+}
+
+.section-subtitle {
+  font-size: 1.0625rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 0;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 0.78rem 1.35rem;
+  min-height: 44px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.btn-primary {
+  background-color: var(--color-dark-orange);
+  color: var(--color-white);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-dark-orange-hover);
+  color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-secondary {
+  background-color: var(--color-white);
+  color: var(--color-deep-aqua);
+  border-color: var(--color-border-strong);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-mist);
+  color: var(--color-deep-aqua);
+  border-color: var(--color-aqua-teal);
+}
+
+.btn-aqua {
+  background-color: var(--color-aqua-teal);
+  color: var(--color-white);
+}
+
+.btn-aqua:hover {
+  background-color: var(--color-deep-aqua);
+  color: var(--color-white);
+}
+
+.btn-outline-light {
+  background-color: transparent;
+  color: var(--color-white);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.btn-outline-light:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: var(--color-white);
+  border-color: var(--color-white);
+}
+
+.btn-sm {
+  font-size: 0.875rem;
+  padding: 0.55rem 0.95rem;
+  min-height: 40px;
+}
+
+.btn[aria-disabled="true"],
+.btn.is-unconfigured {
+  opacity: 0.72;
+  cursor: not-allowed;
+}
+
+.btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Sticky Header & Navigation
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background-color: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
+  height: var(--header-height);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  gap: var(--space-4);
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-logo img {
+  height: 74px;
+  width: auto;
+  object-fit: contain;
+}
+
+.nav-desktop {
+  display: none;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: var(--space-6);
+}
+
+.nav-link {
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-deep-aqua);
+  padding-block: var(--space-2);
+  position: relative;
+}
+
+.nav-link:hover {
+  color: var(--color-aqua-teal);
+}
+
+.nav-link.is-active {
+  color: var(--color-aqua-teal);
+}
+
+.nav-link.is-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 2.5px;
+  background-color: var(--color-logo-orange);
+  border-radius: 2px;
+}
+
+.header-cta {
+  padding: 0.58rem 1.1rem;
+  min-height: 40px;
+  font-size: 0.875rem;
+}
+
+.header-cta.is-active {
+  background-color: var(--color-deep-aqua);
+}
+
+/* Mobile Menu Toggle */
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+  color: var(--color-deep-aqua);
+  cursor: pointer;
+}
+
+.menu-toggle:hover {
+  border-color: var(--color-aqua-teal);
+  color: var(--color-aqua-teal);
+}
+
+.nav-mobile {
+  display: none;
+  position: fixed;
+  top: var(--header-height);
+  left: 0;
+  right: 0;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-5);
+  z-index: 890;
+}
+
+.nav-mobile.is-open {
+  display: block;
+}
+
+.nav-mobile-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.nav-mobile-link {
+  display: block;
+  padding: 0.75rem var(--space-3);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--color-deep-aqua);
+  border-radius: var(--radius-sm);
+}
+
+.nav-mobile-link:hover,
+.nav-mobile-link.is-active {
+  background-color: var(--color-mist);
+  color: var(--color-aqua-teal);
+}
+
+.nav-mobile-cta {
+  margin-top: var(--space-3);
+  width: 100%;
+}
+
+@media (min-width: 900px) {
+  .nav-desktop {
+    display: flex;
+  }
+  .menu-toggle,
+  .nav-mobile {
+    display: none !important;
+  }
+}
+
+/* ==========================================================================
+   Hero Section & River Curve
+   ========================================================================== */
+.hero {
+  position: relative;
+  background-color: var(--color-white);
+  overflow: hidden;
+  padding-top: var(--space-10);
+  padding-bottom: var(--space-16);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 580px;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  line-height: 1.18;
+  margin-bottom: var(--space-4);
+  color: var(--color-deep-aqua);
+}
+
+.hero-subtitle {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-6);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.hero-media {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border);
+  aspect-ratio: 16 / 10;
+}
+
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.river-divider {
+  display: block;
+  width: 100%;
+  height: 36px;
+  margin-top: -1px;
+}
+
+.river-divider--hero {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 32px;
+  pointer-events: none;
+}
+
+@media (min-width: 900px) {
+  .hero {
+    padding-top: var(--space-12);
+    padding-bottom: var(--space-20);
+  }
+  .hero-grid {
+    grid-template-columns: 1.05fr 1fr;
+    gap: var(--space-12);
+  }
+}
+
+/* ==========================================================================
+   Page Banner (Subpages)
+   ========================================================================== */
+.page-banner {
+  background-color: var(--color-deep-aqua);
+  color: var(--color-white);
+  padding-block: var(--space-12);
+  position: relative;
+  overflow: hidden;
+}
+
+.page-banner h1 {
+  color: var(--color-white);
+  font-size: clamp(1.75rem, 3vw, 2.375rem);
+  margin-bottom: var(--space-3);
+}
+
+.page-banner p {
+  color: var(--color-footer-text);
+  max-width: 680px;
+  font-size: 1.0625rem;
+  margin-bottom: 0;
+}
+
+.page-banner .river-divider--hero {
+  height: 24px;
+}
+
+/* ==========================================================================
+   Cards & Grids
+   ========================================================================== */
+.grid-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .grid-cards--2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-cards--3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-cards--4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .grid-cards--3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .grid-cards--4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.card--interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-aqua-teal);
+}
+
+.card-media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--color-mist);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 320ms ease;
+}
+
+.card--interactive:hover .card-media img {
+  transform: scale(1.03);
+}
+
+.card-body {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-title {
+  font-size: 1.125rem;
+  margin-bottom: var(--space-2);
+  color: var(--color-deep-aqua);
+}
+
+.card-text {
+  font-size: 0.9375rem;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-4);
+  flex: 1;
+}
+
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-aqua-teal);
+}
+
+.card-link:hover {
+  color: var(--color-dark-orange);
+}
+
+.card-link svg {
+  width: 16px;
+  height: 16px;
+  transition: transform var(--transition-fast);
+}
+
+.card--interactive:hover .card-link svg,
+.card-link:hover svg {
+  transform: translateX(3px);
+}
+
+/* Split Feature (About preview, About page, Applications) */
+.split-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+@media (min-width: 860px) {
+  .split-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-12);
+  }
+  .split-grid--reverse .split-media {
+    order: 2;
+  }
+}
+
+.split-media {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  aspect-ratio: 4 / 3;
+}
+
+.split-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Industries Grid */
+.industry-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  box-shadow: var(--shadow-sm);
+}
+
+.industry-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-aqua-soft);
+  color: var(--color-aqua-teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.industry-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.industry-name {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-deep-aqua);
+  margin: 0 0 var(--space-1) 0;
+}
+
+.industry-desc {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* Business Focus Pillars */
+.focus-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-aqua-teal);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.focus-card h3 {
+  font-size: 1.0625rem;
+  margin-bottom: var(--space-2);
+}
+
+.focus-card p {
+  font-size: 0.9375rem;
+  margin-bottom: 0;
+}
+
+/* Contact CTA Band */
+.cta-band {
+  background-color: var(--color-peach-tint);
+  border: 1px solid #F3D2BC;
+  border-radius: var(--radius-lg);
+  padding: var(--space-8) var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+@media (min-width: 860px) {
+  .cta-band {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-10);
+  }
+}
+
+.cta-band-copy {
+  max-width: 560px;
+}
+
+.cta-band-copy h2 {
+  margin-bottom: var(--space-2);
+}
+
+.cta-band-copy p {
+  margin-bottom: 0;
+}
+
+.cta-band-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* ==========================================================================
+   Products Catalogue Page
+   ========================================================================== */
+.catalogue-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .catalogue-layout {
+    grid-template-columns: 280px 1fr;
+  }
+}
+
+/* Desktop Sidebar */
+.catalogue-sidebar {
+  display: none;
+}
+
+@media (min-width: 960px) {
+  .catalogue-sidebar {
+    display: block;
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-6));
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+    box-shadow: var(--shadow-sm);
+  }
+}
+
+.sidebar-heading {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-3);
+  padding-inline: var(--space-2);
+}
+
+.category-nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.category-nav-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 0.625rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-deep-aqua);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.category-nav-btn:hover {
+  background-color: var(--color-mist);
+  color: var(--color-aqua-teal);
+}
+
+.category-nav-btn.is-active {
+  background-color: var(--color-aqua-soft);
+  color: var(--color-deep-aqua);
+  font-weight: 600;
+  border-color: #BBE0E5;
+}
+
+.category-count {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-mist);
+  color: var(--color-text-secondary);
+  flex-shrink: 0;
+}
+
+.category-nav-btn.is-active .category-count {
+  background-color: var(--color-aqua-teal);
+  color: var(--color-white);
+}
+
+/* Search & Mobile Filter Controls */
+.catalogue-controls {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  margin-bottom: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+@media (min-width: 640px) {
+  .catalogue-controls-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+}
+
+.search-field-wrap {
+  position: relative;
+  flex: 1;
+}
+
+.search-field-icon {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem 2.5rem 0.6rem 2.5rem;
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  color: var(--color-deep-aqua);
+  background-color: var(--color-mist);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--color-aqua-teal);
+  background-color: var(--color-white);
+  box-shadow: 0 0 0 3px rgba(17, 138, 153, 0.14);
+}
+
+.search-clear-btn {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-clear-btn:hover {
+  color: var(--color-deep-aqua);
+  background-color: var(--color-border);
+}
+
+.mobile-category-select-wrap {
+  display: block;
+  margin-top: var(--space-3);
+}
+
+@media (min-width: 640px) {
+  .mobile-category-select-wrap {
+    margin-top: 0;
+    min-width: 240px;
+  }
+}
+
+@media (min-width: 960px) {
+  .mobile-category-select-wrap {
+    display: none;
+  }
+}
+
+.category-select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem 0.85rem;
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  color: var(--color-deep-aqua);
+  background-color: var(--color-mist);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.results-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.reset-filters-btn {
+  background: none;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-aqua-teal);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.reset-filters-btn:hover {
+  color: var(--color-dark-orange);
+}
+
+/* Category Banner inside Catalogue */
+.catalogue-category-group {
+  margin-bottom: var(--space-5);
+}
+
+.catalogue-category-header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-aqua-teal);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  margin-bottom: var(--space-3);
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.catalogue-category-header:hover {
+  border-color: var(--color-border-strong);
+  border-left-color: var(--color-aqua-teal);
+  box-shadow: var(--shadow-sm);
+}
+
+@media (min-width: 640px) {
+  .catalogue-category-header {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.catalogue-category-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.category-toggle-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-mist);
+  color: var(--color-aqua-teal);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  align-self: flex-end;
+  transition: transform var(--transition-fast), background-color var(--transition-fast), color var(--transition-fast);
+}
+
+@media (min-width: 640px) {
+  .category-toggle-icon {
+    align-self: center;
+  }
+}
+
+.catalogue-category-toggle:hover .category-toggle-icon {
+  background-color: var(--color-aqua-teal);
+  color: var(--color-white);
+}
+
+.catalogue-category-toggle[aria-expanded="true"] .category-toggle-icon {
+  transform: rotate(180deg);
+  background-color: var(--color-aqua-soft);
+  color: var(--color-deep-aqua);
+}
+
+.catalogue-category-thumb {
+  width: 96px;
+  height: 72px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1px solid var(--color-border);
+}
+
+.catalogue-category-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.catalogue-category-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-1);
+}
+
+.catalogue-category-title-row h2 {
+  font-size: 1.25rem;
+  margin: 0;
+  color: var(--color-deep-aqua);
+}
+
+.catalogue-category-desc {
+  font-size: 0.9375rem;
+  margin: 0;
+}
+
+/* Product Accordion / Compact Cards */
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.product-list[hidden] {
+  display: none;
+}
+
+.product-item {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.product-item:hover {
+  border-color: var(--color-border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.product-header-btn,
+.product-item-link {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  text-align: left;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+
+.product-item-link:hover .product-name {
+  color: var(--color-aqua-teal);
+}
+
+.product-item-link:hover .product-toggle-icon {
+  background-color: var(--color-aqua-teal);
+  color: var(--color-white);
+}
+
+.product-header-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.product-name {
+  font-family: var(--font-heading);
+  font-size: 1.03125rem;
+  font-weight: 700;
+  color: var(--color-deep-aqua);
+  margin: 0 0 0.25rem 0;
+}
+
+.product-brief {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.product-toggle-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-mist);
+  color: var(--color-aqua-teal);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.product-header-btn[aria-expanded="true"] .product-toggle-icon {
+  transform: rotate(180deg);
+  background-color: var(--color-aqua-soft);
+}
+
+.product-details {
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-4) var(--space-5) var(--space-5);
+  background-color: #FAFDFD;
+}
+
+.product-details[hidden] {
+  display: none;
+}
+
+.product-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .product-meta-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.product-meta-block h4 {
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-aqua-teal);
+  margin-bottom: var(--space-1);
+}
+
+.product-meta-block p {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  color: var(--color-deep-aqua);
+}
+
+.product-contact-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 1px dashed var(--color-border);
+}
+
+.product-contact-note {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.product-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.empty-state {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-12) var(--space-6);
+  text-align: center;
+}
+
+.empty-state h3 {
+  margin-bottom: var(--space-2);
+}
+
+.empty-state p {
+  max-width: 460px;
+  margin-inline: auto;
+  margin-bottom: var(--space-5);
+}
+
+/* ==========================================================================
+   Applications Page
+   ========================================================================== */
+.app-section {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .app-section {
+    padding: var(--space-8);
+  }
+}
+
+.app-list {
+  margin: 0 0 var(--space-5) 0;
+  padding-left: 1.25rem;
+  color: var(--color-text-secondary);
+}
+
+.app-list li {
+  margin-bottom: var(--space-1);
+}
+
+.app-category-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.disclaimer-box {
+  background-color: var(--color-aqua-soft);
+  border: 1px solid #BBE0E5;
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  font-size: 0.9375rem;
+  color: var(--color-deep-aqua);
+}
+
+/* ==========================================================================
+   Contact Page
+   ========================================================================== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 860px) {
+  .contact-grid {
+    grid-template-columns: 1fr 1.2fr;
+  }
+}
+
+.contact-info-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-detail-list {
+  list-style: none;
+  margin: var(--space-5) 0 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.contact-detail-item {
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.contact-detail-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.contact-detail-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-aqua-teal);
+  margin-bottom: 2px;
+}
+
+.contact-detail-value {
+  font-size: 0.975rem;
+  font-weight: 500;
+  color: var(--color-deep-aqua);
+}
+
+.contact-channel-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.channel-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  box-shadow: var(--shadow-sm);
+}
+
+@media (min-width: 560px) {
+  .channel-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.channel-card-info {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.channel-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-peach-tint);
+  color: var(--color-dark-orange);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.channel-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.channel-card h3 {
+  font-size: 1.0625rem;
+  margin-bottom: 2px;
+}
+
+.channel-card p {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  background-color: var(--color-deep-aqua);
+  color: var(--color-footer-text);
+  position: relative;
+}
+
+.footer-wave {
+  display: block;
+  width: 100%;
+  height: 32px;
+  background-color: var(--color-mist);
+}
+
+.footer-main {
+  padding-top: var(--space-12);
+  padding-bottom: var(--space-10);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
+@media (min-width: 640px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .footer-grid {
+    grid-template-columns: 1.4fr 0.8fr 1.1fr 1.1fr;
+  }
+}
+
+.footer-logo-wrap {
+  display: inline-block;
+  background-color: var(--color-white);
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-4);
+}
+
+.footer-logo-wrap img {
+  height: 64px;
+  width: auto;
+}
+
+.footer-intro {
+  font-size: 0.9rem;
+  color: var(--color-footer-muted);
+  margin-bottom: 0;
+  max-width: 300px;
+}
+
+.footer-heading {
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: var(--space-4);
+  position: relative;
+  padding-bottom: var(--space-2);
+}
+
+.footer-heading::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 28px;
+  height: 2px;
+  background-color: var(--color-logo-orange);
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.footer-links a {
+  color: var(--color-footer-text);
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  color: var(--color-logo-orange);
+}
+
+.footer-contact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  font-size: 0.9rem;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  color: var(--color-footer-text);
+}
+
+.footer-contact-item svg {
+  width: 18px;
+  height: 18px;
+  color: var(--color-logo-orange);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.footer-contact-item a {
+  color: var(--color-footer-text);
+}
+
+.footer-contact-item a:hover {
+  color: var(--color-logo-orange);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding-block: var(--space-5);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: 0.85rem;
+  color: var(--color-footer-muted);
+}
+
+/* Floating WhatsApp Button (hidden unless official WhatsApp number is configured) */
+.floating-whatsapp {
+  position: fixed;
+  right: var(--space-5);
+  bottom: var(--space-5);
+  z-index: 950;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  background-color: var(--color-dark-orange);
+  color: var(--color-white);
+  padding: 0.75rem 1.1rem;
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-lg);
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.floating-whatsapp:hover {
+  background-color: var(--color-dark-orange-hover);
+  color: var(--color-white);
+}
+
+.floating-whatsapp[hidden] {
+  display: none;
+}
+
+.floating-whatsapp svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ==========================================================================
+   Individual Product Detail Pages & Catalogue Page Links
+   ========================================================================== */
+.product-item-row {
+  display: flex;
+  align-items: stretch;
+}
+
+.product-item-row .product-header-btn {
+  flex: 1;
+}
+
+.product-page-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 var(--space-4);
+  border-left: 1px solid var(--color-border);
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-aqua-teal);
+  white-space: nowrap;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.product-page-link:hover {
+  background-color: var(--color-mist);
+  color: var(--color-dark-orange);
+}
+
+@media (max-width: 560px) {
+  .product-page-link span {
+    display: none;
+  }
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 0.875rem;
+  margin-bottom: var(--space-3);
+  color: var(--color-footer-muted);
+}
+
+.breadcrumb a {
+  color: var(--color-footer-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-logo-orange);
+}
+
+.product-detail-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+@media (min-width: 768px) {
+  .product-detail-card {
+    padding: var(--space-8);
+  }
+}
+
+.product-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+.product-detail-media {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  aspect-ratio: 4 / 3;
+}
+
+@media (min-width: 860px) {
+  .product-detail-grid {
+    grid-template-columns: 380px 1fr;
+    align-items: stretch;
+  }
+
+  .product-detail-media {
+    aspect-ratio: auto;
+    height: 100%;
+    min-height: 280px;
+  }
+}
+
+.product-detail-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .related-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.related-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  box-shadow: var(--shadow-sm);
+}
+
+.related-card h3 {
+  font-size: 1.03125rem;
+  margin-bottom: var(--space-1);
+}
+
+.related-card p {
+  font-size: 0.875rem;
+  margin-bottom: 0;
+}
+
+</style>
+  <script type="application/ld+json" data-stitch-original-script="6da9709fe45ff97c===assets/images/narmada-exim-logo.png">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Narmada Exim",
+    "description": "B2B supplier of food, dairy, sports nutrition, nutraceutical and functional ingredients.",
+    "logo": "https://lh3.googleusercontent.com/aida/ALJJyrBzuNyVH6MTfAGgVzBg_Ws1sPSN7TWZNrG6aqdR5UZ7GTKpanpHiH7IYOeZ9GMxQL0GpJ9cV56-nnaaUUBXhsMtLkaW42X84SqH02uRj671ZFOODbjvwoHtIKPTPnvxs86iEteEwvfe38gFyO7N9kXTGUKCks5eCP4fzutRbOaZURl9ikyFdlHwGG2jvuFccMu6CY6SnaoHeGCjt-kU9wIfF7yibuY48t1xqh2a4mxPH3X72P049xTTMhJhHg"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="Narmada Exim Home">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBzuNyVH6MTfAGgVzBg_Ws1sPSN7TWZNrG6aqdR5UZ7GTKpanpHiH7IYOeZ9GMxQL0GpJ9cV56-nnaaUUBXhsMtLkaW42X84SqH02uRj671ZFOODbjvwoHtIKPTPnvxs86iEteEwvfe38gFyO7N9kXTGUKCks5eCP4fzutRbOaZURl9ikyFdlHwGG2jvuFccMu6CY6SnaoHeGCjt-kU9wIfF7yibuY48t1xqh2a4mxPH3X72P049xTTMhJhHg" alt="Narmada Exim logo" width="120" height="46" data-stitch-original-src="6da9709fe45ff97c===assets/images/narmada-exim-logo.png">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link is-active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="about.html">About Us</a></li>
+          <li><a class="nav-link" href="products.html">Products</a></li>
+          <li><a class="nav-link" href="applications.html">Applications</a></li>
+        </ul>
+        <a class="btn btn-primary header-cta" href="contact.html">Contact Us</a>
+      </nav>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-mobile" aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile navigation">
+      <ul class="nav-mobile-list">
+        <li><a class="nav-mobile-link is-active" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="nav-mobile-link" href="about.html">About Us</a></li>
+        <li><a class="nav-mobile-link" href="products.html">Products</a></li>
+        <li><a class="nav-mobile-link" href="applications.html">Applications</a></li>
+        <li><a class="btn btn-primary nav-mobile-cta" href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 5.1 Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">B2B Food &amp; Nutritional Ingredient Supplier</span>
+          <h1 id="hero-heading" class="hero-title">Ingredients for Food, Nutrition &amp; Wellness</h1>
+          <p class="hero-subtitle">Explore our diverse portfolio of nutritional, dairy, plant-based and functional ingredients for food, beverage, sports nutrition and nutraceutical applications.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="products.html">Explore Our Products</a>
+            <a class="btn btn-secondary" href="contact.html">Contact Us</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZmAfCGdPf-49_aONVt_xQVk-Yw7FqPWPi9mVVPwxoy6YdJu450Rjf1huBR2o61hFpQXqTbZnRz7diBk_18q1Lmoc648v_vFaJKMwtQ7tZel3d4iD0Y_ZLiqWbXDF1X8-MVXPYnI5vLHo7PkeOiWN3AsVJCetths8nJ5ByzMnRrJn_qmOgxstF_rYBN8lFejmh_cjZXxjLqwcMAylm1RBGsQnoeMhjxayO-FT96JRp1C5fCNU5APNIMDXCaw" alt="Nutritional protein powders, crystalline amino acids and food ingredients in ceramic bowls" width="1280" height="800" data-stitch-original-src="11bf5cad8ce071ec===assets/images/hero-ingredients.webp">
+        </div>
+      </div>
+      <svg class="river-divider river-divider--hero" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#F4FAFA" d="M0,24 C320,48 640,0 960,24 C1180,40 1320,34 1440,18 L1440,48 L0,48 Z"></path>
+      </svg>
+    </section>
+
+    <!-- 5.2 Our Product Portfolio -->
+    <section class="section section--mist" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Product Categories</span>
+          <h2 id="portfolio-heading" class="section-title">Our Product Portfolio</h2>
+          <p class="section-subtitle">Seven specialized ingredient categories supporting food, beverage, dairy, sports nutrition and nutraceutical formulations.</p>
+        </div>
+
+        <div class="grid-cards grid-cards--3">
+          <article class="card card--interactive">
+            <div class="card-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOlAT9A5x2TlxxP68-B48TreQk0pz2b7l4-7dJohJvn-WA3myCVq2l1sbo7a1rYwMzjBjePtBGwozOv5imOMgI5UZxDLQTJrtF7MUJfDnuPYC8SVXJ2-HldkcudWXC0BeRjtvMND7O2ch1pRKCHBaE6LTWyjRP4s6692mAVOYMLd68r4HjHJQyLF1jf-7YfNCK0KSI_iaDbYfoKmDqTMrzhTxnJHnQz-kMba0lAzVah3fc1xmvpiNAMDdm" alt="Fine white crystalline amino acid and creatine powder in a ceramic bowl with measuring scoop" loading="lazy" width="640" height="480" data-stitch-original-src="3aeb90f0ba1e95fb===assets/images/cat-amino-acids.webp">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Amino Acids &amp; Sports Nutrition</h3>
+              <p class="card-text">Amino acids, creatine and nutritional ingredients for sports nutrition and related formulations.</p>
+              <a class="card-link" href="products.html?category=amino-acids-sports-nutrition">
+                Explore Products
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card--interactive">
+            <div class="card-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrASLY5S7fJx4fDOu7TjIx1N5FZKpJDSsh-Z4n-MHO7XSGqO2YZ7A1GPs1hRa3wLWorIUoSNKukKjWFOk1wTuyMyDHSUptORO0fa4xs7NC5zb1CZ_TiwtGTr9_xE4FEShu9t2DTcrrl9zjV-RS40VdKCEGN7gFyvmKoxYT8K9WXkxE95jFNNnsbgmHkwwLBPwxWR5Y2hU_kgF66ZzuibYtFdzei9dUOmkviJ9amIkcrgz_cxP4scADJEWsAPp7ArfBUC" alt="Dairy protein powder and lactose crystals beside fresh milk on a bright neutral surface" loading="lazy" width="640" height="480" data-stitch-original-src="385fe384661c3963===assets/images/cat-dairy-ingredients.webp">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Dairy Ingredients</h3>
+              <p class="card-text">Dairy-derived powders, lactose and milk proteins for food and nutritional applications.</p>
+              <a class="card-link" href="products.html?category=dairy-ingredients">
+                Explore Products
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card--interactive">
+            <div class="card-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe_FTqkyKtkNlr9kj_XTJCQD81d-20Qp3rm7_XL7KjLNOvM4_EZfGIj3EQLouopPeppr-pKpJNC4gcgSD44_zGuJiWcEAFEvuaavsY13Q05-XJ_ifqB-QfwC16UP5Gq7rufGplMZeF08HXAn_Lmw5tQ9JZCfY9aFmXIkywyI7MIBwCJ7RTNwSVXLJC65PXyH4pItyIO_kdlYQyZjjlCKdiV2WVnk5QeGOcDrGNulzd0apoe2hEOUUmH81PVJA" alt="Smooth ivory whey protein concentrate powder in a matte ceramic bowl" loading="lazy" width="640" height="480" data-stitch-original-src="5b8c627522c86901===assets/images/cat-whey-proteins.webp">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Whey Proteins for Food Applications</h3>
+              <p class="card-text">Whey protein concentrates in different grades for food formulations.</p>
+              <a class="card-link" href="products.html?category=whey-proteins-food">
+                Explore Products
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card--interactive">
+            <div class="card-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtl2svRhae6lU4GJctHIneevHb6eJv41PNNJXsZLY9hkJ-_X7IVgoSXs0qF707sKY16Lgfhrs_7lkO-FqEw5KD3xddSUiu1FjwU2AZfyZ_kauucdhz23_TD0vz1BE3e6Og2CCVLymPC_Tv7z_U41jNYJAVxoYCvysJYPrbZ-fh3cymLMavdzmTAu-10V_tk4qfiZ7t-rXNZOZDCziOFzl-9f5wjFIi4sNOESRQwkhlHIkoM38N_EMg7O7WVhac" alt="Pale golden plant protein powder in a ceramic bowl with dried legumes" loading="lazy" width="640" height="480" data-stitch-original-src="6e96cdf4a2230517===assets/images/cat-plant-proteins.webp">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Plant Proteins</h3>
+              <p class="card-text">Plant-based and alternative protein ingredients for nutritional and food products.</p>
+              <a class="card-link" href="products.html?category=plant-proteins">
+                Explore Products
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card--interactive">
+            <div class="card-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTRyAmfWmhcMkLVEtD22kGnLig7vfo2G9oCfeA7VJPg1R8hZ37XN-WTs-Vm4GOD_U-CdNTcYpOWBKQ1asYfpFxYN4nRi7HzLMsBeQg5at2uEV2XtF0D0UZGCT99aZ1Cm4WkQjf75W1krYWZd0WqZ4e749LQqAG8_LO_GWwqTfVRm44SlZGbdn0Tekac2_ci3zs9yCvjxppTjmt69WmGJ1lr2Rxnd3C3RCQ0z1aeoOH9xBn8m4ez4sNZNa3i5c" alt="Assorted bowls of natural and alkalized cocoa powders in shades from light brown to black" loading="lazy" width="640" height="480" data-stitch-original-src="fa25e93659634057===assets/images/cat-cocoa-powders.webp">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Cocoa Powders</h3>
+              <p class="card-text">Natural and alkalized cocoa powders available in a range of colours and characteristics.</p>
+              <a class="card-link" href="products.html?category=cocoa-powders">
+                Explore Products
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card--interactive">
+            <div class="card-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbKm9gcI0SKpYvzG6qJQbfpcwUd4TTPXBt83WmrJ93aGC07zN0dGTXzzaVGLiH7arYuBNMUJ-LghjIFZQxYcOHnBdXvMo-scjoH8y4BwXo3JT1qLc3nD5brUfxhVIy-AhUnlTcPcSFn6QG-Nt2_KGDFGbRU_PFQNJje5pkm9C2Hg4jFGoQYI5U2s1bYHKuDNrPJEGSlQTSwTIl_ADznAkTDlinHtkTaGDVSZVa1xFDrBl9nYepT8-fiV1FlF8" alt="Botanical hydrocolloid powder beside a glass beaker of stabilized gel texture" loading="lazy" width="640" height="480" data-stitch-original-src="b4218e11c58af4b0===assets/images/cat-hydrocolloids.webp">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Hydrocolloids &amp; Functional Systems</h3>
+              <p class="card-text">Ingredients for texture, stabilization, viscosity and other functional food requirements.</p>
+              <a class="card-link" href="products.html?category=hydrocolloids-functional-systems">
+                Explore Products
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card--interactive">
+            <div class="card-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4neIlNOLmdlLQEyFYd0StKYgGJd0TKRrg7-Skd8LVOpME0OJXmYAAYZfqTOLluKDJSoSQbF69-aft0OEfezlnWGCSx-AmY_dLLeTrqP3D83dSabVaSYydilK2ZUhX7ngELDPHp5v9K7FqxGrJiIp7q8Wye8RTzB_sr3uLeJG_mWgfBn7MXW6ZuVKF0PSA8-pnFAR9Y9Fvtk2NDqaIbDBF3JfuS-cWXw0DU_g-U6WHhwqmNRWiFpai8Ka66yBxo9xHqzP_A0Q" alt="Functional food ingredient extracts and crystalline powders in porcelain dishes" loading="lazy" width="640" height="480" data-stitch-original-src="b08b69d4470170b0===assets/images/cat-functional-ingredients.webp">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Functional &amp; Active Ingredients</h3>
+              <p class="card-text">Specialized ingredients for food, beverage and nutritional formulations.</p>
+              <a class="card-link" href="products.html?category=functional-active-ingredients">
+                Explore Products
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.3 About Narmada Exim -->
+    <section class="section section--white" aria-labelledby="about-heading">
+      <div class="container split-grid">
+        <div class="split-media">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYXSbIvreAshuLcpXSJOxbt2GFWuWlS4WCl0wJ9GAjou5rCF5uIKz28VR2LQE_cY7VEjTZd_-yYNhWvhqYUKaRSKpfC4DIq0ceMgVmx2DB1ZixkmtAYeL9-5DHlDqyirwYubg142a3xl6uLHRlwN8TOLC0e6YOJXaZOokVGwpWDcJt6650bTjdUWnR9ik0efUGsJNKNrhlscgdGavCbV2ar5EfwzgPHEG_wgL0a2PIy8UUDDP2qyklGxC_cgE" alt="Assorted dairy, plant protein, cocoa and amino acid ingredient samples in porcelain dishes" loading="lazy" width="640" height="480" data-stitch-original-src="853a9a0e09a155c9===assets/images/about-ingredients.webp">
+        </div>
+        <div>
+          <span class="eyebrow">Who We Are</span>
+          <h2 id="about-heading" class="section-title">About Narmada Exim</h2>
+          <p>Narmada Exim offers a diverse portfolio of ingredients for the food, beverage, dairy, sports nutrition and nutraceutical industries. Our product range brings together proteins, amino acids, dairy ingredients, cocoa powders and functional ingredients to address a wide variety of formulation and manufacturing requirements.</p>
+          <a class="btn btn-aqua" href="about.html">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.4 Industries We Serve -->
+    <section class="section section--mist" aria-labelledby="industries-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Sector Coverage</span>
+          <h2 id="industries-heading" class="section-title">Industries We Serve</h2>
+          <p class="section-subtitle">Supporting manufacturers, procurement teams, distributors and nutrition brands across core food and wellness sectors.</p>
+        </div>
+
+        <div class="grid-cards grid-cards--4">
+          <div class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg>
+            </div>
+            <div>
+              <h3 class="industry-name">Food Processing</h3>
+              <p class="industry-desc">Functional proteins, dairy solids and texturizers for commercial food production.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8l1 5H7l1-5z"></path><path d="M7 7v13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V7"></path></svg>
+            </div>
+            <div>
+              <h3 class="industry-name">Dairy &amp; Dairy Alternatives</h3>
+              <p class="industry-desc">Milk proteins, whey fractions, plant proteins and stabilizers for dairy and alternative lines.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M6 8H5a4 4 0 0 0 0 8h1"></path><line x1="6" y1="12" x2="18" y2="12"></line></svg>
+            </div>
+            <div>
+              <h3 class="industry-name">Sports Nutrition</h3>
+              <p class="industry-desc">Amino acids, creatine grades, whey proteins and hydrolyzed protein isolates.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 20.5 19 12a4.95 4.95 0 1 0-7-7L3.5 13.5a4.95 4.95 0 1 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg>
+            </div>
+            <div>
+              <h3 class="industry-name">Nutraceuticals</h3>
+              <p class="industry-desc">Pharmacopoeial lactose, amino acids and botanical extracts for nutritional blends.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a5 5 0 0 1 5 5v2H7V7a5 5 0 0 1 5-5z"></path><rect x="4" y="9" width="16" height="11" rx="2"></rect></svg>
+            </div>
+            <div>
+              <h3 class="industry-name">Bakery &amp; Confectionery</h3>
+              <p class="industry-desc">Natural and alkalized cocoa powders, whey solids and functional starches.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"></path><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path></svg>
+            </div>
+            <div>
+              <h3 class="industry-name">Food &amp; Beverage</h3>
+              <p class="industry-desc">Dispersible proteins, sweeteners, cocoa and stabilization systems for beverages.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg>
+            </div>
+            <div>
+              <h3 class="industry-name">Plant-Based Nutrition</h3>
+              <p class="industry-desc">Pea, soy, hydrolyzed and fermentation-derived proteins for non-dairy products.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v8"></path><path d="M8 12h8"></path></svg>
+            </div>
+            <div>
+              <h3 class="industry-name">Functional Foods</h3>
+              <p class="industry-desc">Targeted functional systems, fibers and active ingredients for modern formulations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.5 Business Focus -->
+    <section class="section section--white" aria-labelledby="focus-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Our Approach</span>
+          <h2 id="focus-heading" class="section-title">Business Focus</h2>
+          <p class="section-subtitle">Structured around clarity, relevant product selection and straightforward communication for B2B buyers.</p>
+        </div>
+
+        <div class="grid-cards grid-cards--4">
+          <article class="focus-card">
+            <h3>Diverse ingredient portfolio</h3>
+            <p>A broad range spanning amino acids, dairy and whey proteins, plant proteins, cocoa powders, hydrocolloids and functional actives.</p>
+          </article>
+          <article class="focus-card">
+            <h3>Application-focused product selection</h3>
+            <p>Ingredients organized by functional role and end-use sector to help formulators and procurement teams locate suitable grades.</p>
+          </article>
+          <article class="focus-card">
+            <h3>Ingredient sourcing and availability</h3>
+            <p>Direct discussions on current stock, grade options and lead times tailored to your manufacturing schedule.</p>
+          </article>
+          <article class="focus-card">
+            <h3>Product information and specifications</h3>
+            <p>Relevant product information and grade details shared directly upon request for your evaluation and formulation needs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.6 Contact Section -->
+    <section class="section section--mist" aria-labelledby="home-contact-heading">
+      <div class="container">
+        <div class="cta-band">
+          <div class="cta-band-copy">
+            <h2 id="home-contact-heading" class="section-title">Looking for the right ingredient?</h2>
+            <p>Connect with Narmada Exim to discuss your ingredient requirements, product specifications and availability.</p>
+          </div>
+          <div class="cta-band-actions">
+            <a class="btn btn-primary" data-contact-whatsapp>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              Chat on WhatsApp
+            </a>
+            <a class="btn btn-secondary" data-contact-email>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              Send Email
+            </a>
+            <a class="btn btn-aqua" data-contact-phone>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              Call Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1440 36" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#0F3A42" d="M0,18 C360,36 720,0 1080,22 C1260,32 1360,24 1440,12 L1440,36 L0,36 Z"></path>
+    </svg>
+    <div class="container footer-main">
+      <div class="footer-grid">
+        <div>
+          <a class="footer-logo-wrap" href="index.html" aria-label="Narmada Exim Home">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBzuNyVH6MTfAGgVzBg_Ws1sPSN7TWZNrG6aqdR5UZ7GTKpanpHiH7IYOeZ9GMxQL0GpJ9cV56-nnaaUUBXhsMtLkaW42X84SqH02uRj671ZFOODbjvwoHtIKPTPnvxs86iEteEwvfe38gFyO7N9kXTGUKCks5eCP4fzutRbOaZURl9ikyFdlHwGG2jvuFccMu6CY6SnaoHeGCjt-kU9wIfF7yibuY48t1xqh2a4mxPH3X72P049xTTMhJhHg" alt="Narmada Exim logo" width="115" height="44" data-stitch-original-src="6da9709fe45ff97c===assets/images/narmada-exim-logo.png">
+          </a>
+          <p class="footer-intro">B2B supplier of food, dairy, sports nutrition, nutraceutical and functional ingredients for manufacturers and nutrition brands.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="applications.html">Applications</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Product Categories</h3>
+          <ul class="footer-links">
+            <li><a href="products.html?category=amino-acids-sports-nutrition">Amino Acids &amp; Sports Nutrition</a></li>
+            <li><a href="products.html?category=dairy-ingredients">Dairy Ingredients</a></li>
+            <li><a href="products.html?category=whey-proteins-food">Whey Proteins for Food Applications</a></li>
+            <li><a href="products.html?category=plant-proteins">Plant Proteins</a></li>
+            <li><a href="products.html?category=cocoa-powders">Cocoa Powders</a></li>
+            <li><a href="products.html?category=hydrocolloids-functional-systems">Hydrocolloids &amp; Functional Systems</a></li>
+            <li><a href="products.html?category=functional-active-ingredients">Functional &amp; Active Ingredients</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact Information</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              <span>WhatsApp: <a data-contact-whatsapp data-config-text="whatsappNumber">[To be provided]</a></span>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>Email: <a data-contact-email data-config-text="email">[To be provided]</a></span>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>Phone: <a data-contact-phone data-config-text="phone">[To be provided]</a></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-current-year>2026</span> Narmada Exim. All rights reserved.</span>
+        <span>Informational B2B Ingredient Catalogue</span>
+      </div>
+    </div>
+  </footer>
+
+  <a id="floating-whatsapp" class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script data-stitch-original-src="fa3897a86b2fda07===assets/js/company-config.js">/**
+ * Narmada Exim — Centralized Company Configuration
+ * Update the official company contact details below.
+ * Until an official value is provided, leave the string empty ("")
+ * so the website displays "[To be provided]" without creating broken links.
+ */
+window.NARMADA_CONFIG = {
+  companyName: "Narmada Exim",
+  officeAddress: "",
+  email: "",
+  phone: "",
+  // Enter digits only with country code, e.g. "919876543210"
+  whatsappNumber: "",
+  businessHours: "",
+  websiteUrl: "https://narmadaexim.com"
+};
+</script>
+  <script data-stitch-original-src="13aa651ffbeff9c6===assets/js/main.js">/**
+ * Narmada Exim — Shared Navigation, Contact Config Hydration & Catalogue Logic
+ */
+(function () {
+  "use strict";
+
+  const config = window.NARMADA_CONFIG || {};
+
+  function hasValue(val) {
+    return typeof val === "string" && val.trim().length > 0;
+  }
+
+  function buildWhatsAppUrl(message) {
+    if (!hasValue(config.whatsappNumber)) return null;
+    const digits = config.whatsappNumber.replace(/[^\d]/g, "");
+    if (!digits) return null;
+    const base = `https://wa.me/${digits}`;
+    return message ? `${base}?text=${encodeURIComponent(message)}` : base;
+  }
+
+  function buildMailtoUrl(subject) {
+    if (!hasValue(config.email)) return null;
+    const base = `mailto:${config.email.trim()}`;
+    return subject ? `${base}?subject=${encodeURIComponent(subject)}` : base;
+  }
+
+  function buildTelUrl() {
+    if (!hasValue(config.phone)) return null;
+    const cleaned = config.phone.replace(/[^\d+]/g, "");
+    return cleaned ? `tel:${cleaned}` : null;
+  }
+
+  function configureLinkElement(el, url, fallbackLabel) {
+    if (!el) return;
+    if (url) {
+      el.setAttribute("href", url);
+      el.removeAttribute("aria-disabled");
+      el.classList.remove("is-unconfigured");
+      if (url.startsWith("https://wa.me/")) {
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+      }
+    } else {
+      el.removeAttribute("href");
+      el.setAttribute("aria-disabled", "true");
+      el.classList.add("is-unconfigured");
+      if (fallbackLabel) {
+        el.setAttribute("title", fallbackLabel);
+      }
+      el.addEventListener("click", function (e) {
+        if (el.getAttribute("aria-disabled") === "true") {
+          e.preventDefault();
+        }
+      });
+    }
+  }
+
+  function hydrateContactDetails() {
+    // Text fields
+    document.querySelectorAll("[data-config-text]").forEach(function (el) {
+      const key = el.getAttribute("data-config-text");
+      const val = config[key];
+      el.textContent = hasValue(val) ? val.trim() : "[To be provided]";
+    });
+
+    // General WhatsApp links
+    const waUrl = buildWhatsAppUrl("Hello Narmada Exim, I would like to enquire about your ingredient portfolio.");
+    document.querySelectorAll("[data-contact-whatsapp]").forEach(function (el) {
+      configureLinkElement(el, waUrl, "Official WhatsApp number will be available once configured.");
+    });
+
+    // General Email links
+    const mailUrl = buildMailtoUrl("Ingredient Enquiry – Narmada Exim");
+    document.querySelectorAll("[data-contact-email]").forEach(function (el) {
+      configureLinkElement(el, mailUrl, "Official business email will be available once configured.");
+    });
+
+    // General Phone links
+    const telUrl = buildTelUrl();
+    document.querySelectorAll("[data-contact-phone]").forEach(function (el) {
+      configureLinkElement(el, telUrl, "Official business phone number will be available once configured.");
+    });
+
+    // Product-specific WhatsApp & Email links (on individual product pages)
+    document.querySelectorAll("[data-product-whatsapp]").forEach(function (el) {
+      const productName = el.getAttribute("data-product-whatsapp");
+      const url = buildWhatsAppUrl(`Hello, I would like to know more about ${productName}.`);
+      configureLinkElement(el, url, "Official WhatsApp number will be available once configured.");
+    });
+    document.querySelectorAll("[data-product-email]").forEach(function (el) {
+      const productName = el.getAttribute("data-product-email");
+      const url = buildMailtoUrl(`Product Information – ${productName}`);
+      configureLinkElement(el, url, "Official business email will be available once configured.");
+    });
+
+    // Floating WhatsApp button (only shown once official WhatsApp number is configured)
+    const floatingWa = document.getElementById("floating-whatsapp");
+    if (floatingWa) {
+      if (waUrl) {
+        floatingWa.setAttribute("href", waUrl);
+        floatingWa.removeAttribute("hidden");
+      } else {
+        floatingWa.setAttribute("hidden", "");
+      }
+    }
+  }
+
+  function initMobileNav() {
+    const toggleBtn = document.getElementById("menu-toggle");
+    const mobileNav = document.getElementById("nav-mobile");
+    if (!toggleBtn || !mobileNav) return;
+
+    toggleBtn.addEventListener("click", function () {
+      const isOpen = mobileNav.classList.toggle("is-open");
+      toggleBtn.setAttribute("aria-expanded", String(isOpen));
+      toggleBtn.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && mobileNav.classList.contains("is-open")) {
+        mobileNav.classList.remove("is-open");
+        toggleBtn.setAttribute("aria-expanded", "false");
+        toggleBtn.setAttribute("aria-label", "Open navigation menu");
+        toggleBtn.focus();
+      }
+    });
+  }
+
+  function initYear() {
+    document.querySelectorAll("[data-current-year]").forEach(function (el) {
+      el.textContent = String(new Date().getFullYear());
+    });
+  }
+
+  /* ========================================================================
+     Products Catalogue Page Controller
+     ======================================================================== */
+  function initCatalogue() {
+    const root = document.getElementById("catalogue-root");
+    if (!root || !window.NARMADA_CATALOGUE) return;
+
+    const { categories, products } = window.NARMADA_CATALOGUE;
+    const sidebarList = document.getElementById("category-sidebar-list");
+    const mobileSelect = document.getElementById("mobile-category-select");
+    const searchInput = document.getElementById("product-search");
+    const clearSearchBtn = document.getElementById("clear-search-btn");
+    const resultsSummary = document.getElementById("results-summary");
+    const resetFiltersBtn = document.getElementById("reset-filters-btn");
+    const productsContainer = document.getElementById("catalogue-products");
+
+    const params = new URLSearchParams(window.location.search);
+    const initialCategory = params.get("category");
+    const validCategoryIds = new Set(categories.map(function (c) { return c.id; }));
+
+    const state = {
+      category: validCategoryIds.has(initialCategory) ? initialCategory : "all",
+      query: params.get("q") ? params.get("q").trim() : ""
+    };
+
+    if (searchInput && state.query) {
+      searchInput.value = state.query;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderCategoryControls() {
+      if (sidebarList) {
+        let html = `
+          <li>
+            <button type="button" class="category-nav-btn ${state.category === "all" ? "is-active" : ""}" data-category-id="all">
+              <span>All Products</span>
+              <span class="category-count">${products.length}</span>
+            </button>
+          </li>
+        `;
+        categories.forEach(function (cat) {
+          const count = products.filter(function (p) { return p.categoryId === cat.id; }).length;
+          const activeClass = state.category === cat.id ? "is-active" : "";
+          html += `
+            <li>
+              <button type="button" class="category-nav-btn ${activeClass}" data-category-id="${escapeHtml(cat.id)}">
+                <span>${escapeHtml(cat.name)}</span>
+                <span class="category-count">${count}</span>
+              </button>
+            </li>
+          `;
+        });
+        sidebarList.innerHTML = html;
+      }
+
+      if (mobileSelect) {
+        let optionsHtml = `<option value="all">All Products (${products.length})</option>`;
+        categories.forEach(function (cat) {
+          const count = products.filter(function (p) { return p.categoryId === cat.id; }).length;
+          const selected = state.category === cat.id ? "selected" : "";
+          optionsHtml += `<option value="${escapeHtml(cat.id)}" ${selected}>${escapeHtml(cat.name)} (${count})</option>`;
+        });
+        mobileSelect.innerHTML = optionsHtml;
+      }
+    }
+
+    function matchesQuery(product, queryLower) {
+      if (!queryLower) return true;
+      const cat = categories.find(function (c) { return c.id === product.categoryId; });
+      const haystack = [
+        product.name,
+        product.description,
+        product.variants || "",
+        (product.applications || []).join(" "),
+        (product.characteristics || []).join(" "),
+        cat ? cat.name : ""
+      ].join(" ").toLowerCase();
+      return haystack.includes(queryLower);
+    }
+
+    function renderCatalogue() {
+      const queryLower = state.query.toLowerCase();
+      const filteredProducts = products.filter(function (p) {
+        const catMatch = state.category === "all" || p.categoryId === state.category;
+        return catMatch && matchesQuery(p, queryLower);
+      });
+
+      if (clearSearchBtn) {
+        clearSearchBtn.hidden = state.query.length === 0;
+      }
+
+      if (resetFiltersBtn) {
+        resetFiltersBtn.hidden = state.category === "all" && state.query.length === 0;
+      }
+
+      if (resultsSummary) {
+        const activeCatObj = categories.find(function (c) { return c.id === state.category; });
+        const scopeLabel = activeCatObj ? activeCatObj.name : "All Categories";
+        const plural = filteredProducts.length === 1 ? "product" : "products";
+        resultsSummary.textContent = state.query
+          ? `Showing ${filteredProducts.length} ${plural} in ${scopeLabel} matching "${state.query}"`
+          : `Showing ${filteredProducts.length} ${plural} in ${scopeLabel}`;
+      }
+
+      if (filteredProducts.length === 0) {
+        productsContainer.innerHTML = `
+          <div class="empty-state">
+            <h3>No matching ingredients found</h3>
+            <p>No products matched your current search or category filter. Clear your filters to browse all ${products.length} ingredients, or contact us directly if you are looking for a specific grade.</p>
+            <button type="button" class="btn btn-primary" id="empty-reset-btn">Show All Products</button>
+          </div>
+        `;
+        const emptyReset = document.getElementById("empty-reset-btn");
+        if (emptyReset) {
+          emptyReset.addEventListener("click", resetFilters);
+        }
+        return;
+      }
+
+      const categoriesToRender = categories.filter(function (cat) {
+        if (state.category !== "all" && cat.id !== state.category) return false;
+        return filteredProducts.some(function (p) { return p.categoryId === cat.id; });
+      });
+
+      let html = "";
+      const autoExpand = state.category !== "all" || state.query.length > 0;
+      categoriesToRender.forEach(function (cat) {
+        const catProducts = filteredProducts.filter(function (p) { return p.categoryId === cat.id; });
+        const listId = `cat-products-${escapeHtml(cat.id)}`;
+        const isExpanded = autoExpand;
+
+        html += `
+          <section class="catalogue-category-group" aria-labelledby="cat-heading-${escapeHtml(cat.id)}">
+            <button type="button" class="catalogue-category-header catalogue-category-toggle" aria-expanded="${isExpanded}" aria-controls="${listId}">
+              <div class="catalogue-category-thumb">
+                <img src="${escapeHtml(cat.image)}" alt="${escapeHtml(cat.imageAlt)}" loading="lazy" width="96" height="72">
+              </div>
+              <div class="catalogue-category-info">
+                <div class="catalogue-category-title-row">
+                  <h2 id="cat-heading-${escapeHtml(cat.id)}">${escapeHtml(cat.name)}</h2>
+                  <span class="category-count">${catProducts.length} ${catProducts.length === 1 ? "product" : "products"}</span>
+                </div>
+                <p class="catalogue-category-desc">${escapeHtml(cat.description)}</p>
+              </div>
+              <span class="category-toggle-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="product-list" id="${listId}" ${isExpanded ? "" : "hidden"}>
+        `;
+
+        catProducts.forEach(function (product) {
+          const pageUrl = `products/${escapeHtml(product.id)}.html`;
+
+          html += `
+            <article class="product-item">
+              <a class="product-header-btn product-item-link" href="${pageUrl}">
+                <div class="product-header-main">
+                  <h3 class="product-name">${escapeHtml(product.name)}</h3>
+                  <p class="product-brief">${escapeHtml(product.description)}</p>
+                </div>
+              </a>
+            </article>
+          `;
+        });
+
+        html += `</div></section>`;
+      });
+
+      productsContainer.innerHTML = html;
+
+      productsContainer.querySelectorAll(".catalogue-category-toggle").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const list = document.getElementById(btn.getAttribute("aria-controls"));
+          const expanded = btn.getAttribute("aria-expanded") === "true";
+          btn.setAttribute("aria-expanded", String(!expanded));
+          if (list) {
+            list.hidden = expanded;
+          }
+        });
+      });
+    }
+
+    function syncUrl() {
+      const url = new URL(window.location.href);
+      if (state.category && state.category !== "all") {
+        url.searchParams.set("category", state.category);
+      } else {
+        url.searchParams.delete("category");
+      }
+      if (state.query) {
+        url.searchParams.set("q", state.query);
+      } else {
+        url.searchParams.delete("q");
+      }
+      window.history.replaceState({}, "", url.toString());
+    }
+
+    function selectCategory(catId) {
+      state.category = catId;
+      renderCategoryControls();
+      renderCatalogue();
+      syncUrl();
+    }
+
+    function resetFilters() {
+      state.category = "all";
+      state.query = "";
+      if (searchInput) searchInput.value = "";
+      renderCategoryControls();
+      renderCatalogue();
+      syncUrl();
+    }
+
+    if (sidebarList) {
+      sidebarList.addEventListener("click", function (e) {
+        const btn = e.target.closest(".category-nav-btn");
+        if (!btn) return;
+        selectCategory(btn.getAttribute("data-category-id"));
+      });
+    }
+
+    if (mobileSelect) {
+      mobileSelect.addEventListener("change", function () {
+        selectCategory(mobileSelect.value);
+      });
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener("input", function () {
+        state.query = searchInput.value.trim();
+        renderCatalogue();
+        syncUrl();
+      });
+    }
+
+    if (clearSearchBtn) {
+      clearSearchBtn.addEventListener("click", function () {
+        state.query = "";
+        if (searchInput) {
+          searchInput.value = "";
+          searchInput.focus();
+        }
+        renderCatalogue();
+        syncUrl();
+      });
+    }
+
+    if (resetFiltersBtn) {
+      resetFiltersBtn.addEventListener("click", resetFilters);
+    }
+
+    renderCategoryControls();
+    renderCatalogue();
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    initYear();
+    initMobileNav();
+    hydrateContactDetails();
+    initCatalogue();
+  });
+})();
+</script>
+
+
+</body></html>

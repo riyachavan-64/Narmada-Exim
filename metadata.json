@@ -1,0 +1,6 @@
+{
+  "name": "Narmada Exim",
+  "description": "B2B food, dairy, sports nutrition, nutraceutical and functional ingredient catalogue for manufacturers, procurement teams and nutrition brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
